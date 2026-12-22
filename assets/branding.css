@@ -146,13 +146,13 @@ body.page-id-1736 [data-elementor-type="header"] .elementor-section{border-botto
    object-position oopar ki taraf rakha hai taake text kata na ho. */
 img[src*="ij-office-wall-portrait"]{object-fit:cover!important;object-position:center 22%!important;background:none!important}
 
-/* ?v=12 WhatsApp button fade: page ke sab se neeche footer credit ke paas
+/* ?v=13 WhatsApp button fade: page ke sab se neeche footer credit ke paas
    button smooth fade out ho jata hai taake credit poora dikhe, oopar scroll
    par fade in ho kar wapas aa jata hai. Gayab haalat mein click nahi hota.
    JS assets/lazy-media.js mein hai. */
 .ij-wa-btn{transition:transform .2s,background .2s,opacity .45s ease}
 .ij-wa-btn.ij-wa-hidden{opacity:0;pointer-events:none}
-/* ?v=12 service pages nav homepage ke nav ka asal code copy hai. Homepage
+/* ?v=13 service pages nav homepage ke nav ka asal code copy hai. Homepage
    header overlay hai (height 0), service pages ka purana header flow mein
    92px (mobile 67px) jagah leta tha. Content wahi jagah par rahe aur pill
    ke neeche na dhake, is liye utni hi top jagah di hai. Nav bilkul
@@ -168,7 +168,7 @@ body.page-id-824 header .elementor-element-919950b,
 body.page-id-1422 header .elementor-element-919950b,
 body.page-id-1547 header .elementor-element-919950b,
 body.page-id-1736 header .elementor-element-919950b{background-color:#000000!important}
-/* ?v=12 Clients carousel mobile: 2 cards ke saath arrows card ke naam par
+/* ?v=13 Clients carousel mobile: 2 cards ke saath arrows card ke naam par
    aa rahe thay, mobile par arrows hata diye hain, swipe aur smooth scroll
    chalta rahe ga. */
 @media(max-width:768px){
