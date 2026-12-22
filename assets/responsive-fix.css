@@ -102,3 +102,30 @@
   .elementor-element-7cd41c4 .elementor-icon svg { height: 28px !important; }
   body.page-id-1884 .premium-carousel-template .elementor-image-box-content { padding-right: 40px !important; }
 }
+
+/* 10. Home service cards (?v=10): tablet 700-1100 par left text right walay
+   panel se chipka hua tha, gap zero tha, is liye harf panel ke neeche ja
+   rahe thay. Text column ko right padding di hai aur heading thori chhoti
+   ki hai taake text panel se clear rahe. Sticky stacking animation waisi
+   hi hai. Mobile aur desktop par koi farq nahi. */
+@media (min-width: 700px) and (max-width: 1100px) {
+  .elementor-element-776be40 .elementor-column:first-child > .elementor-element-populated,
+  .elementor-element-50e8760 .elementor-column:first-child > .elementor-element-populated,
+  .elementor-element-6e4edd1 .elementor-column:first-child > .elementor-element-populated,
+  .elementor-element-c2b7d52 .elementor-column:first-child > .elementor-element-populated {
+    padding-right: 28px !important;
+  }
+  .elementor-element-776be40 .elementor-widget-heading .elementor-heading-title,
+  .elementor-element-50e8760 .elementor-widget-heading .elementor-heading-title,
+  .elementor-element-6e4edd1 .elementor-widget-heading .elementor-heading-title,
+  .elementor-element-c2b7d52 .elementor-widget-heading .elementor-heading-title {
+    font-size: 34px !important;
+  }
+}
+
+/* 11. Book a Call heading (?v=10): tablet 700-1100 par FIND wali heading ka
+   oopar wala hissa nav pill ke neeche aa raha tha. Heading ko oopar se
+   thori jagah di hai taake pill se poori clear ho. */
+@media (min-width: 700px) and (max-width: 1100px) {
+  body.page-id-1884 .elementor-element-b09396f { margin-top: 40px !important; }
+}
