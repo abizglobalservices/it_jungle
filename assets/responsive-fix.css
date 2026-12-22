@@ -83,3 +83,22 @@
   .elementor-element-8ec6051 .elementor-heading-title { font-size: 92px !important; line-height: 1.02 !important; }
   .elementor-element-ad9f0cf { width: 150px !important; max-width: 150px !important; }
 }
+
+/* 9. Book a Call testimonial quote mark (?v=4): at tablet widths the quote
+   icon widget (elementor-element-7cd41c4, only on Book a Call) sat on top
+   of the attribution name/role instead of at the card right edge as on
+   desktop. Push it to the right edge, reserve padding on the attribution
+   text so it can never run under the icon, keep the mark secondary white
+   on the red card. Tablet only, desktop and mobile untouched. */
+@media (min-width: 700px) and (max-width: 1024px) {
+  .elementor-element-7cd41c4 { width: 100% !important; max-width: 100% !important; }
+  .elementor-element-7cd41c4 .elementor-icon-wrapper { text-align: right !important; }
+  .elementor-element-7cd41c4 .elementor-icon { color: #FFFFFF !important; }
+  .elementor-element-7cd41c4 .elementor-icon svg { fill: #FFFFFF !important; }
+  body.page-id-1884 .premium-carousel-template .elementor-image-box-content { padding-right: 48px !important; }
+}
+@media (min-width: 700px) and (max-width: 820px) {
+  .elementor-element-7cd41c4 .elementor-icon { font-size: 28px !important; }
+  .elementor-element-7cd41c4 .elementor-icon svg { height: 28px !important; }
+  body.page-id-1884 .premium-carousel-template .elementor-image-box-content { padding-right: 40px !important; }
+}
