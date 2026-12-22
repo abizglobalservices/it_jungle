@@ -3,7 +3,7 @@
 Static archival copy of the ZED Digitals website, extracted from the live WordPress reference site for preservation and review.
 
 - Source URL: https://zeddigitals.com/
-- Live copy: https://abizglobalservices.github.io/it_jungle/?v=1
+- Live copy: https://abizglobalservices.github.io/it_jungle/?v=2
 - Repo: https://github.com/abizglobalservices/it_jungle
 - Pages: 13 (Home, About, Book a Call, Career, Contact, Long-Form Video Editing, Podcast Editing, Short-Form Video Editing, YouTube Growth Partnership, Career: YouTube Growth Strategist, Career: Email Marketing, Career: Long-Form Video Editor, Editors Table Invite)
 
