@@ -7,9 +7,13 @@ html{scrollbar-color:#E10600 #000000}
 ::-webkit-scrollbar-thumb{background:#E10600;border-radius:6px}
 :focus-visible{outline:2px solid #E10600;outline-offset:2px}
 input:focus,textarea:focus,select:focus{border-color:#E10600!important;box-shadow:0 0 0 2px rgba(225,6,0,.25)!important}
-#zedchat-btn{border:2px solid #FFFFFF!important}
 [data-elementor-type="footer"] img[src*="it-jungle-logo"]{filter:brightness(0) invert(1)}
-/* IT JUNGLE tiger logo */
+/* IT JUNGLE tiger logo: lockup aspect matches reference logo footprint */
 img[src*="it-jungle-logo"]{object-fit:contain}
-#zed-preloader .zed-logo{width:250px;max-width:62vw}
-@media (max-width:768px){#zed-preloader .zed-logo{width:195px}}
+/* Mobile parity ?v=6: list bullet icons were red on the red service cards
+   (reference: light blue on blue). White keeps them visible like reference. */
+body.home .elementor-icon-list-icon svg.e-fas-dot-circle{fill:#FFFFFF!important}
+/* Book a Call header logo width matches reference (142px) */
+body.page-id-1884 .elementor-element-da3a22b img[src*="it-jungle-logo"]{width:142px!important;height:auto!important}
+/* Editors invite card logo width matches reference card logo */
+body.page-id-4024 img[src*="it-jungle-logo"]{width:230px!important;height:auto!important}
