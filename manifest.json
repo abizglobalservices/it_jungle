@@ -356,6 +356,8 @@
   "https://zeddigitals.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/../webfonts/fa-solid-900.woff2": "wp-content/plugins/elementor/assets/lib/font-awesome/css/../webfonts/fa-solid-900.woff2",
   "https://zeddigitals.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/../webfonts/fa-solid-900.woff": "wp-content/plugins/elementor/assets/lib/font-awesome/css/../webfonts/fa-solid-900.woff",
   "https://zeddigitals.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/../webfonts/fa-brands-400.svg#fontawesome": "wp-content/plugins/elementor/assets/lib/font-awesome/css/../webfonts/fa-brands-400.svg",
-  "https://zeddigitals.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/../webfonts/fa-solid-900.ttf": "wp-content/plugins/elementor/assets/lib/font-awesome/css/../webfonts/fa-solid-900.ttf"
+  "https://zeddigitals.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/../webfonts/fa-solid-900.ttf": "wp-content/plugins/elementor/assets/lib/font-awesome/css/../webfonts/fa-solid-900.ttf",
+  "https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Inter:wght@400;500;600&display=swap": "assets/fonts/google-montserrat-2c79f985.css",
+  "https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js": "assets/js/html2canvas.min.js"
  }
 }
