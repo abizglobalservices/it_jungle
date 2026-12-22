@@ -4,7 +4,7 @@
 /* 1. Chat button must not permanently cover the footer credit on mobile.
    Extra scroll room lets the credit scroll clear of the fixed chat button. */
 @media (max-width: 1024px) {
-  /* ?v=13: credit ke neeche wali extra kaali jagah khatam. Pehle 88px/113px
+  /* ?v=14: credit ke neeche wali extra kaali jagah khatam. Pehle 88px/113px
      scroll room thi taake chat button credit na dhake, ab WhatsApp button
      neeche fade out ho jata hai is liye extra jagah ki zaroorat nahi.
      Sirf mamooli margin rehta hai jo footer ke andar pehle se hai. */
@@ -134,7 +134,7 @@
   body.page-id-1884 .elementor-element-b09396f { margin-top: 40px !important; }
 }
 
-/* 12. Mobile menu laal block fix (?v=13): mobile/tablet dropdown mein
+/* 12. Mobile menu laal block fix (?v=14): mobile/tablet dropdown mein
    khulay Services (highlighted) aur active item dono par poora laal
    background aa raha tha, dono mil kar bara laal block ban jata tha aur
    Services ka label ghayab lagta tha. Ab dropdown mein kisi item par
