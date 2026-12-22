@@ -1,0 +1,85 @@
+/* Responsive fix round ?v=2: scoped overrides only.
+   Desktop above 1024px is untouched. No text, image, JS or animation changes. */
+
+/* 1. Chat button must not permanently cover the footer credit on mobile.
+   Extra scroll room lets the credit scroll clear of the fixed chat button. */
+@media (max-width: 1024px) {
+  footer.elementor-location-footer { background: #000; padding-bottom: 88px !important; }
+  /* Book a Call has no footer element; its last section is the credit bar. */
+  .elementor-element-ccca9a6 { padding-bottom: 113px !important; }
+  /* Editors invite has no footer or credit bar; keep scroll room there. */
+  body.page-id-4024 { padding-bottom: 88px !important; }
+}
+
+/* 3. Home hero heading clipped at 320px (nowrap heading wider than container). */
+@media (max-width: 340px) {
+  .mb-heading { font-size: 26px !important; }
+}
+
+/* Tablet range where the defects were measured: 768px and 1024px. */
+@media (min-width: 700px) and (max-width: 1024px) {
+
+  /* 2. Footer email clipped: rebalance footer columns into two rows so the
+     Contact Info column is wide enough for the full email address. */
+  .elementor-element-c50bc8b > .elementor-container { flex-wrap: wrap !important; }
+  .elementor-element-5fa1834 { width: 100% !important; flex: 0 0 100% !important; max-width: 100% !important; margin-bottom: 28px !important; }
+  .elementor-element-5fa1834 > .elementor-widget-wrap { height: auto !important; align-content: flex-start !important; }
+  .elementor-element-842900f { width: 28% !important; flex: 0 0 28% !important; max-width: 28% !important; }
+  .elementor-element-c894fdb { width: 36% !important; flex: 0 0 36% !important; max-width: 36% !important; }
+  .elementor-element-682610a { width: 36% !important; flex: 0 0 36% !important; max-width: 36% !important; }
+  .elementor-element-9268dd4 .elementor-icon-list-text { white-space: normal !important; overflow-wrap: anywhere; }
+
+  /* 4. About Why Choose Us bento: stack the two outer columns so the inner
+     cards get full width and headings stop clipping/overlapping. */
+  .elementor-element-1465169 > .elementor-container { flex-wrap: wrap !important; }
+  .elementor-element-825c78a,
+  .elementor-element-6691baa { width: 100% !important; flex: 0 0 100% !important; max-width: 100% !important; }
+  .elementor-element-6691baa { margin-top: 20px !important; }
+  .elementor-element-35576de,
+  .elementor-element-c3db8f2,
+  .elementor-element-a5aa3c0,
+  .elementor-element-7256cd5 { width: 100% !important; max-width: 100% !important; }
+  /* About team carousel portrait was oversized (652px at 768, 908px at 1024). */
+  .elementor-element-8bb0ad5 img {
+    width: min(100%, 400px) !important; height: auto !important;
+    margin-left: auto !important; margin-right: auto !important; display: block;
+  }
+
+  /* 5. Career How We Hire: negative top margin pulled the step circles over
+     the intro sentence. Give the steps row clear space below the intro. */
+  .elementor-element-6427497 { margin-top: 14px !important; }
+
+  /* 6. Book a Call: Channels We Scaled heading touched the video card,
+     Follow Us wrapped to two lines, testimonial/service columns left large
+     empty areas. */
+  .elementor-element-65a6a1d .elementor-heading-title { font-size: 54px !important; line-height: 1.05 !important; }
+  .elementor-element-553255d { white-space: nowrap !important; flex-shrink: 0 !important; }
+  .elementor-element-4061640 > .elementor-widget-wrap { flex-wrap: nowrap !important; align-items: center !important; }
+  .elementor-element-182e18a .elementor-widget-wrap { justify-content: center !important; }
+  .elementor-element-4201598 > .elementor-container > .elementor-column > .elementor-widget-wrap { justify-content: center !important; }
+
+  /* 7. Contact: widen the form/details containers and ease placeholder size
+     so the form uses the available width and placeholders are not truncated. */
+  .elementor-element-1111a6a,
+  .elementor-element-b27714f { width: calc(100% + 52px) !important; max-width: calc(100% + 52px) !important; margin-left: -26px !important; }
+  .elementor-element-1111a6a > .elementor-container,
+  .elementor-element-b27714f > .elementor-container { max-width: 720px !important; width: 100% !important; }
+  .elementor-element-4aae447 input,
+  .elementor-element-4aae447 textarea { font-size: 15px !important; }
+
+  /* 8. Home clients carousel: portrait image filled the tall card and looked
+     heavily cropped in a 600px tall preview. Cap it, keep whole ratio. */
+  .elementor-element-d199285 .elementor-image-box-img {
+    width: min(100%, 380px) !important;
+    margin-left: auto !important; margin-right: auto !important;
+  }
+  .elementor-element-d199285 .elementor-image-box-img img { width: 100% !important; height: auto !important; }
+}
+
+/* 6. Book a Call hero at 768px: Channel pill overlapped the G of GROWTH.
+   Slightly smaller hero type and pill keep them clear of each other. */
+@media (min-width: 700px) and (max-width: 820px) {
+  .elementor-element-b09396f .elementor-heading-title,
+  .elementor-element-8ec6051 .elementor-heading-title { font-size: 92px !important; line-height: 1.02 !important; }
+  .elementor-element-ad9f0cf { width: 150px !important; max-width: 150px !important; }
+}
