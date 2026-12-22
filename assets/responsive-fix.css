@@ -15,9 +15,11 @@
   body.page-id-4024 { padding-bottom: 0 !important; }
 }
 
-/* 3. Home hero heading clipped at 320px (nowrap heading wider than container). */
+/* 3. Home hero heading clipped at 320px (nowrap heading wider than container).
+   ?v=16: specificity barhai hai kyun ke hero ka inline style ab is file ke
+   baad aata hai aur us ka 30px !important jeet raha tha. */
 @media (max-width: 340px) {
-  .mb-heading { font-size: 26px !important; }
+  body .mb-content .mb-heading { font-size: 26px !important; }
 }
 
 /* Tablet range where the defects were measured: 768px and 1024px. */
