@@ -4,11 +4,15 @@
 /* 1. Chat button must not permanently cover the footer credit on mobile.
    Extra scroll room lets the credit scroll clear of the fixed chat button. */
 @media (max-width: 1024px) {
-  footer.elementor-location-footer { background: #000; padding-bottom: 88px !important; }
+  /* ?v=12: credit ke neeche wali extra kaali jagah khatam. Pehle 88px/113px
+     scroll room thi taake chat button credit na dhake, ab WhatsApp button
+     neeche fade out ho jata hai is liye extra jagah ki zaroorat nahi.
+     Sirf mamooli margin rehta hai jo footer ke andar pehle se hai. */
+  footer.elementor-location-footer { background: #000; padding-bottom: 0 !important; }
   /* Book a Call has no footer element; its last section is the credit bar. */
-  .elementor-element-ccca9a6 { padding-bottom: 113px !important; }
-  /* Editors invite has no footer or credit bar; keep scroll room there. */
-  body.page-id-4024 { padding-bottom: 88px !important; }
+  .elementor-element-ccca9a6 { padding-bottom: 24px !important; }
+  /* Editors invite has no footer or credit bar. */
+  body.page-id-4024 { padding-bottom: 0 !important; }
 }
 
 /* 3. Home hero heading clipped at 320px (nowrap heading wider than container). */
