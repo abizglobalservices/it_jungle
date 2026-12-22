@@ -26,7 +26,7 @@
   videos.forEach(function (v) { io.observe(v); });
 })();
 
-/* IT JUNGLE ?v=14: floating WhatsApp button page ke sab se neeche fade out,
+/* IT JUNGLE ?v=15: floating WhatsApp button page ke sab se neeche fade out,
    oopar scroll par fade in. Saaray pages par, mobile aur desktop dono. */
 (function () {
   var btn = document.querySelector('.ij-wa-btn');
@@ -51,7 +51,7 @@
   update();
 })();
 
-/* IT JUNGLE ?v=14: Clients carousel mobile par 2 cards ek saath aur musalsal
+/* IT JUNGLE ?v=15: Clients carousel mobile par 2 cards ek saath aur musalsal
    smooth scroll. Sirf mobile (768px tak) par speed/ease badalta hai, tablet
    aur desktop waisa hi rehta hai. Swipe ke baad autoplay khud dobara chal
    parta hai. */

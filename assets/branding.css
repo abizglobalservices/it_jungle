@@ -18,8 +18,8 @@ body.page-id-1884 .elementor-element-da3a22b img[src*="it-jungle-logo"]{width:14
 /* Editors invite card logo width matches reference card logo */
 body.page-id-4024 img[src*="it-jungle-logo"]{width:230px!important;height:auto!important}
 /* ?v=8 Sardar: nav mein sirf bara tiger, footer mein tiger oopar bara text neeche */
-img.ij-nav-tiger{width:46px!important;height:auto!important;object-fit:contain;display:block}
-@media(min-width:1025px){img.ij-nav-tiger{width:56px!important}}
+img.ij-nav-tiger{width:46px!important;height:40.8px!important;object-fit:contain;display:block}
+@media(min-width:1025px){img.ij-nav-tiger{width:56px!important;height:49.7px!important}}
 .ij-footer-lockup{display:inline-flex;flex-direction:column;align-items:center;gap:6px;line-height:1}
 .ij-footer-lockup img.ij-footer-tiger{width:124px!important;height:auto!important;object-fit:contain;display:block;filter:none!important}
 .ij-footer-text{font-family:Montserrat,Arial,sans-serif;font-weight:800;font-size:30px;letter-spacing:.5px;white-space:nowrap}
@@ -146,13 +146,13 @@ body.page-id-1736 [data-elementor-type="header"] .elementor-section{border-botto
    object-position oopar ki taraf rakha hai taake text kata na ho. */
 img[src*="ij-office-wall-portrait"]{object-fit:cover!important;object-position:center 22%!important;background:none!important}
 
-/* ?v=14 WhatsApp button fade: page ke sab se neeche footer credit ke paas
+/* ?v=15 WhatsApp button fade: page ke sab se neeche footer credit ke paas
    button smooth fade out ho jata hai taake credit poora dikhe, oopar scroll
    par fade in ho kar wapas aa jata hai. Gayab haalat mein click nahi hota.
    JS assets/lazy-media.js mein hai. */
 .ij-wa-btn{transition:transform .2s,background .2s,opacity .45s ease}
 .ij-wa-btn.ij-wa-hidden{opacity:0;pointer-events:none}
-/* ?v=14 service pages nav homepage ke nav ka asal code copy hai. Homepage
+/* ?v=15 service pages nav homepage ke nav ka asal code copy hai. Homepage
    header overlay hai (height 0), service pages ka purana header flow mein
    92px (mobile 67px) jagah leta tha. Content wahi jagah par rahe aur pill
    ke neeche na dhake, is liye utni hi top jagah di hai. Nav bilkul
@@ -168,7 +168,7 @@ body.page-id-824 header .elementor-element-919950b,
 body.page-id-1422 header .elementor-element-919950b,
 body.page-id-1547 header .elementor-element-919950b,
 body.page-id-1736 header .elementor-element-919950b{background-color:#000000!important}
-/* ?v=14 Clients carousel mobile: 2 cards ke saath arrows card ke naam par
+/* ?v=15 Clients carousel mobile: 2 cards ke saath arrows card ke naam par
    aa rahe thay, mobile par arrows hata diye hain, swipe aur smooth scroll
    chalta rahe ga. */
 @media(max-width:768px){
@@ -183,7 +183,7 @@ body.page-id-1736 header .elementor-element-919950b{min-height:75px}
   body.page-id-1422 header .elementor-element-919950b,
   body.page-id-1547 header .elementor-element-919950b,
   body.page-id-1736 header .elementor-element-919950b{min-height:58px}}
-/* ?v=14 tablet par service pill homepage jaisa: 768 se 1024 tak homepage
+/* ?v=15 tablet par service pill homepage jaisa: 768 se 1024 tak homepage
    pill 57.8px hai lekin service pill min-height 75px ki wajah se ooncha
    tha. Tablet par wahi 57.8px kar diya, desktop aur mobile waisay hi. */
 @media(min-width:768px) and (max-width:1024px){
@@ -191,3 +191,18 @@ body.page-id-1736 header .elementor-element-919950b{min-height:75px}
   body.page-id-1422 header .elementor-element-919950b,
   body.page-id-1547 header .elementor-element-919950b,
   body.page-id-1736 header .elementor-element-919950b{min-height:57.8px}}
+/* ?v=15 load flash khatam: branding.css aur responsive-fix.css pehle body
+   ke aakhir mein load hoti theen, is liye pehle lamhon mein nav pill
+   bohat ooncha aur tiger oversized dikhta tha. Ab dono CSS head mein
+   hain, nav pehle lamhay se sahi size mein dikhta hai. Tiger ki height
+   bhi tay kar di hai taake image load honay par pill na uchhle.
+   1024 par saaray pages ek jaisay: desktop menu links 1025 se oopar,
+   1024 aur neeche hamburger. Poora menu 1024 par zabardasti dikhane se
+   pill 232px ooncha ho jata tha aur links do line mein toot jate thay,
+   is liye sab pages par hamburger wala haal pakka kar diya hai. */
+@media(max-width:1024px){
+  header .elementor-element-55f9d16{display:none!important}
+}
+@media(min-width:1025px){
+  header .elementor-element-c0a0afa{display:none!important}
+}
