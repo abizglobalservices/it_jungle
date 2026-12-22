@@ -3,7 +3,7 @@
 Static copy of the reference website, extracted from the live WordPress reference site and rebranded to IT JUNGLE (primary red #E10600, secondary white) on 2026-12-22.
 
 - Source URL: https://zeddigitals.com/
-- Live copy: https://abizglobalservices.github.io/it_jungle/?v=4
+- Live copy: https://abizglobalservices.github.io/it_jungle/?v=5
 - Repo: https://github.com/abizglobalservices/it_jungle
 - Pages: 13 (Home, About, Book a Call, Career, Contact, Long-Form Video Editing, Podcast Editing, Short-Form Video Editing, YouTube Growth Partnership, Career: YouTube Growth Strategist, Career: Email Marketing, Career: Long-Form Video Editor, Editors Table Invite)
 

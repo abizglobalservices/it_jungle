@@ -9,3 +9,7 @@ html{scrollbar-color:#E10600 #000000}
 input:focus,textarea:focus,select:focus{border-color:#E10600!important;box-shadow:0 0 0 2px rgba(225,6,0,.25)!important}
 #zedchat-btn{border:2px solid #FFFFFF!important}
 [data-elementor-type="footer"] img[src*="it-jungle-logo"]{filter:brightness(0) invert(1)}
+/* IT JUNGLE tiger logo */
+img[src*="it-jungle-logo"]{object-fit:contain}
+#zed-preloader .zed-logo{width:250px;max-width:62vw}
+@media (max-width:768px){#zed-preloader .zed-logo{width:195px}}
