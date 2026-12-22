@@ -103,7 +103,7 @@
   body.page-id-1884 .premium-carousel-template .elementor-image-box-content { padding-right: 40px !important; }
 }
 
-/* 10. Home service cards (?v=10): tablet 700-1100 par left text right walay
+/* 10. Home service cards (?v=11): tablet 700-1100 par left text right walay
    panel se chipka hua tha, gap zero tha, is liye harf panel ke neeche ja
    rahe thay. Text column ko right padding di hai aur heading thori chhoti
    ki hai taake text panel se clear rahe. Sticky stacking animation waisi
@@ -123,7 +123,7 @@
   }
 }
 
-/* 11. Book a Call heading (?v=10): tablet 700-1100 par FIND wali heading ka
+/* 11. Book a Call heading (?v=11): tablet 700-1100 par FIND wali heading ka
    oopar wala hissa nav pill ke neeche aa raha tha. Heading ko oopar se
    thori jagah di hai taake pill se poori clear ho. */
 @media (min-width: 700px) and (max-width: 1100px) {
