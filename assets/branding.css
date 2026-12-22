@@ -26,7 +26,114 @@ img.ij-nav-tiger{width:46px!important;height:auto!important;object-fit:contain;d
 .ij-footer-it{color:#FFFFFF}
 .ij-footer-jungle{color:#E10600}
 @media(min-width:1025px){.ij-footer-lockup img.ij-footer-tiger{width:164px!important}.ij-footer-text{font-size:38px}}
-.ij-footer-lockup-book img.ij-footer-tiger{width:68px!important}
-.ij-footer-lockup-book .ij-footer-text{font-size:19px}
-@media(min-width:1025px){.ij-footer-lockup-book img.ij-footer-tiger{width:84px!important}.ij-footer-lockup-book .ij-footer-text{font-size:22px}}
+/* ?v=9 Book a Call tiger sizes baaki pages jaisay: mobile nav par Elementor
+   ki max-height 26px tiger ko chhota kar rahi thi, woh hata di. Footer
+   lockup ab book page par bhi wahi 124/30 mobile aur 164/38 desktop hai. */
+body.page-id-1884 .funnel-header #head img.ij-nav-tiger{width:46px!important;max-height:none!important}
+@media(min-width:1025px){body.page-id-1884 .funnel-header #head img.ij-nav-tiger{width:56px!important}}
+.ij-footer-lockup-book{align-items:flex-start}
+@media(max-width:374px){.ij-footer-lockup-book img.ij-footer-tiger{width:112px!important}}
 video.ij-gif-video{width:100%;height:auto;display:block;object-fit:cover}
+/* ?v=9 nav properties pehle jaisi: bara tiger pill ko ooncha kar raha tha
+   (desktop 75 se 91, mobile 58 se 70). Pill ki vertical padding utni hi
+   kam kar di taake pill height, position aur menu ki jagah pehle jaisi ho.
+   Baaki saari properties, rang, border, radius, animation same hain. */
+.elementor-element-919950b{padding-top:8px!important;padding-bottom:8px!important}
+@media(max-width:1024px){.elementor-element-919950b{padding-top:4px!important;padding-bottom:4px!important}}
+/* ?v=9 service pages ka nav Home jaisa dark pill: safed full width bar hata
+   diya. Wahi pill shape, size, position, white tiger, white menu, laal
+   active/hover, wahi dropdown aur animation. */
+body.page-id-824 .elementor-element-6e5c24d,body.page-id-1422 .elementor-element-6e5c24d,
+body.page-id-1547 .elementor-element-6e5c24d,body.page-id-1736 .elementor-element-6e5c24d{
+  margin-top:18px!important;padding:8px 20px!important;border-radius:100px!important;
+  border:1px solid rgba(255,255,255,.17)!important;background:rgba(8,8,8,.9)!important;
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  transition:background .3s,border .3s,border-radius .3s,box-shadow .3s}
+body.page-id-824 [data-elementor-type="header"],body.page-id-1422 [data-elementor-type="header"],
+body.page-id-1547 [data-elementor-type="header"],body.page-id-1736 [data-elementor-type="header"]{
+  background:transparent!important;border-bottom:none!important;box-shadow:none!important}
+body.page-id-824 [data-elementor-type="header"] .elementor-nav-menu a,
+body.page-id-1422 [data-elementor-type="header"] .elementor-nav-menu a,
+body.page-id-1547 [data-elementor-type="header"] .elementor-nav-menu a,
+body.page-id-1736 [data-elementor-type="header"] .elementor-nav-menu a,
+body.page-id-824 [data-elementor-type="header"] .elementskit-navbar-nav a,
+body.page-id-1422 [data-elementor-type="header"] .elementskit-navbar-nav a,
+body.page-id-1547 [data-elementor-type="header"] .elementskit-navbar-nav a,
+body.page-id-1736 [data-elementor-type="header"] .elementskit-navbar-nav a{color:#FFFFFF!important}
+body.page-id-824 [data-elementor-type="header"] .elementor-nav-menu a:hover,
+body.page-id-1422 [data-elementor-type="header"] .elementor-nav-menu a:hover,
+body.page-id-1547 [data-elementor-type="header"] .elementor-nav-menu a:hover,
+body.page-id-1736 [data-elementor-type="header"] .elementor-nav-menu a:hover,
+body.page-id-824 [data-elementor-type="header"] .elementskit-navbar-nav a:hover,
+body.page-id-1422 [data-elementor-type="header"] .elementskit-navbar-nav a:hover,
+body.page-id-1547 [data-elementor-type="header"] .elementskit-navbar-nav a:hover,
+body.page-id-1736 [data-elementor-type="header"] .elementskit-navbar-nav a:hover,
+body.page-id-824 [data-elementor-type="header"] .elementor-item-active,
+body.page-id-1422 [data-elementor-type="header"] .elementor-item-active,
+body.page-id-1547 [data-elementor-type="header"] .elementor-item-active,
+body.page-id-1736 [data-elementor-type="header"] .elementor-item-active{color:#E10600!important}
+body.page-id-824 .elementor-menu-toggle,body.page-id-1422 .elementor-menu-toggle,
+body.page-id-1547 .elementor-menu-toggle,body.page-id-1736 .elementor-menu-toggle{color:#FFFFFF!important}
+@media(max-width:1024px){
+  body.page-id-824 .elementor-element-6e5c24d,body.page-id-1422 .elementor-element-6e5c24d,
+  body.page-id-1547 .elementor-element-6e5c24d,body.page-id-1736 .elementor-element-6e5c24d{
+    margin-top:10px!important;padding:4px 10px 4px 15px!important}}
+/* ?v=9 nayi HD hero images: heading left dark hisse par, team right par.
+   Mobile par position right ki taraf taake log kate na hon aur heading
+   dark hisse par saaf parhi jaye. */
+.elementor-element-9957e6c .elementor-motion-effects-layer,
+.elementor-element-d7a8b79 .elementor-motion-effects-layer,
+.elementor-element-ae4471f .elementor-motion-effects-layer{background-position:center center!important}
+@media(max-width:767px){
+  .elementor-element-9957e6c .elementor-motion-effects-layer,
+  .elementor-element-d7a8b79 .elementor-motion-effects-layer,
+  .elementor-element-ae4471f .elementor-motion-effects-layer{background-position:72% center!important}}
+/* ?v=9 floating WhatsApp button: purana chat widget hata diya, button ka
+   size 60px aur jagah right 20 bottom 20 waisi hi hai. Rang WhatsApp hara
+   rakha hai taake pehchana jaye. */
+.ij-wa-btn{position:fixed;right:20px;bottom:20px;width:60px;height:60px;border-radius:50%;
+  background:#25D366;color:#FFFFFF!important;display:flex;align-items:center;justify-content:center;
+  font-size:32px;line-height:1;z-index:2147483000;box-shadow:0 10px 30px rgba(37,211,102,.4);
+  transition:transform .2s,background .2s;text-decoration:none!important}
+.ij-wa-btn:hover{background:#1EBE5B;color:#FFFFFF!important;transform:translateY(-2px)}
+/* ?v=9 footer credit ABIZ GLOBAL SERVICES laal: kaale background par
+   #E10600 gehra lagta hai, is liye usi red family ka roshan shade
+   #FF2A1F rakha hai taake saaf parha jaye. */
+a[href="https://abizglobalservices.com/"]{color:#FF2A1F!important;font-weight:700}
+a[href="https://abizglobalservices.com/"]:hover{color:#FF5546!important;text-decoration:underline}
+/* Service nav tiger Home wali jagah par center */
+body.page-id-824 .elementor-element-71a8b25,body.page-id-1422 .elementor-element-71a8b25,
+body.page-id-1547 .elementor-element-71a8b25,body.page-id-1736 .elementor-element-71a8b25{width:149px;margin-left:21px}
+body.page-id-824 img.ij-nav-tiger,body.page-id-1422 img.ij-nav-tiger,
+body.page-id-1547 img.ij-nav-tiger,body.page-id-1736 img.ij-nav-tiger{margin:0 auto}
+@media(max-width:1024px){
+  body.page-id-824 .elementor-element-71a8b25,body.page-id-1422 .elementor-element-71a8b25,
+  body.page-id-1547 .elementor-element-71a8b25,body.page-id-1736 .elementor-element-71a8b25{width:128px;margin-left:0}}
+/* ?v=9 Home service cards poora show hon: card ooncha tha aur sticky top
+   zyada tha, is liye card ka neeche wala hissa aur panel screen se bahar
+   reh jata tha aur agla card usay dhak deta tha. Padding aur sticky top
+   kam kiye hain, stacking animation waisi hi hai, har card ka offset
+   pehle ki tarah barhta hai. */
+.elementor-element-776be40,.elementor-element-50e8760,
+.elementor-element-6e4edd1,.elementor-element-c2b7d52{padding:45px 50px!important}
+.elementor-element-776be40{top:120px!important}
+.elementor-element-50e8760{top:145px!important}
+.elementor-element-6e4edd1{top:170px!important}
+.elementor-element-c2b7d52{top:195px!important}
+@media(max-width:767px){
+  .elementor-element-776be40,.elementor-element-50e8760,
+  .elementor-element-6e4edd1,.elementor-element-c2b7d52{padding:20px 22px!important}
+  .elementor-element-776be40{top:76px!important}
+  .elementor-element-50e8760{top:84px!important}
+  .elementor-element-6e4edd1{top:92px!important}
+  .elementor-element-c2b7d52{top:100px!important}
+  .elementor-element-776be40 video.ij-gif-video,.elementor-element-50e8760 video.ij-gif-video,
+  .elementor-element-6e4edd1 video.ij-gif-video,.elementor-element-c2b7d52 video.ij-gif-video{
+    width:92%!important;margin:0 auto;display:block}}
+/* Office wall image poori dikhe, AWESOME text kata na ho */
+img[src*="ij-office-wall"]{object-fit:contain!important;background:#141414}
+/* Service nav ke neeche safed bar wali line hata di */
+body.page-id-824 [data-elementor-type="header"] .elementor-section,
+body.page-id-1422 [data-elementor-type="header"] .elementor-section,
+body.page-id-1547 [data-elementor-type="header"] .elementor-section,
+body.page-id-1736 [data-elementor-type="header"] .elementor-section{border-bottom:none!important}
