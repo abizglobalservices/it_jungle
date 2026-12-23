@@ -206,3 +206,30 @@ body.page-id-1736 header .elementor-element-919950b{min-height:75px}
 @media(min-width:1025px){
   header .elementor-element-c0a0afa{display:none!important}
 }
+/* ?v=17 Sardar: nav mein tiger ke saath laal IT JUNGLE text */
+a:has(>img.ij-nav-tiger){display:inline-flex!important;align-items:center;gap:8px;text-decoration:none!important}
+.ij-nav-brand{font-family:Montserrat,Arial,sans-serif;font-weight:800;font-size:18px;letter-spacing:.5px;color:#FF2A1F;white-space:nowrap;line-height:1}
+@media(min-width:1025px){.ij-nav-brand{font-size:22px}}
+@media(max-width:374px){.ij-nav-brand{font-size:12px}a:has(>img.ij-nav-tiger){gap:5px}img.ij-nav-tiger{width:42px!important;height:37.3px!important}}
+@media(max-width:374px){.elementor-element-919950b,.elementor-element-6e5c24d{min-height:57.8px!important}}
+/* ?v=17 Sardar: Clients cards mobile par sab ek size, text andar fit.
+   Naam do line honay se kuch cards oonchay thay aur lambe naam
+   (musclemonsters, ProfSteveKeen) card se bahar ja rahe thay. */
+@media(max-width:768px){
+  #premium-carousel-wrapper-d199285 .slick-track{display:flex!important;align-items:stretch}
+  #premium-carousel-wrapper-d199285 .slick-slide{height:auto!important}
+  #premium-carousel-wrapper-d199285 .slick-slide>div,
+  #premium-carousel-wrapper-d199285 .slick-slide .elementor,
+  #premium-carousel-wrapper-d199285 .slick-slide .elementor-section,
+  #premium-carousel-wrapper-d199285 .slick-slide .elementor-container,
+  #premium-carousel-wrapper-d199285 .slick-slide .elementor-column,
+  #premium-carousel-wrapper-d199285 .slick-slide .elementor-widget-wrap{height:100%!important}
+  #premium-carousel-wrapper-d199285 .elementor-image-box-content{max-width:100%;box-sizing:border-box;padding:0 6px}
+  #premium-carousel-wrapper-d199285 .elementor-image-box-title{font-size:14px!important;line-height:1.3!important;overflow-wrap:anywhere;word-break:break-word}
+  #premium-carousel-wrapper-d199285 .elementor-image-box-title a{font-size:14px!important;overflow-wrap:anywhere}
+  #premium-carousel-wrapper-d199285 .elementor-image-box-description{font-size:12px!important;overflow-wrap:anywhere}
+}
+@media(max-width:374px){
+  #premium-carousel-wrapper-d199285 .elementor-image-box-title,
+  #premium-carousel-wrapper-d199285 .elementor-image-box-title a{font-size:13px!important}
+}
