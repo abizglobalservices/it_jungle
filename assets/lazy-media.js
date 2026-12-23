@@ -51,10 +51,12 @@
   update();
 })();
 
-/* IT JUNGLE ?v=15: Clients carousel mobile par 2 cards ek saath aur musalsal
-   smooth scroll. Sirf mobile (768px tak) par speed/ease badalta hai, tablet
-   aur desktop waisa hi rehta hai. Swipe ke baad autoplay khud dobara chal
-   parta hai. */
+/* IT JUNGLE ?v=19: Clients carousel mobile par 2 poore cards ek saath
+   dikhte hain, phir smoothly aglay 2 cards par slide hota hai, thora
+   rukta hai, phir aglay joray par jata hai. Pehle musalsal harkat ki
+   wajah se aksar ek card poora aur side walay aadhe dikhte thay.
+   Sirf mobile (768px tak) par hai, tablet aur desktop waisa hi rehta
+   hai. Swipe ke baad autoplay khud dobara chal parta hai. */
 (function () {
   var el = document.getElementById('premium-carousel-d199285');
   if (!el) return;
@@ -68,9 +70,11 @@
     var $el = window.jQuery(el);
     var slick = $el.slick('getSlick');
     var opts = mobile
-      ? { autoplay: true, autoplaySpeed: 0, speed: 3000, cssEase: 'linear',
-          slidesToScroll: 1, pauseOnHover: true, pauseOnFocus: false }
-      : { autoplaySpeed: 5000, speed: 2000, cssEase: 'ease', pauseOnFocus: false };
+      ? { autoplay: true, autoplaySpeed: 2600, speed: 900,
+          cssEase: 'cubic-bezier(.45,.05,.25,1)',
+          slidesToScroll: 2, pauseOnHover: true, pauseOnFocus: false }
+      : { autoplay: true, autoplaySpeed: 5000, speed: 2000, cssEase: 'ease',
+          slidesToScroll: 1, pauseOnFocus: false };
     Object.keys(opts).forEach(function (k) {
       slick.options[k] = opts[k];
       if (slick.originalSettings) slick.originalSettings[k] = opts[k];

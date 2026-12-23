@@ -214,6 +214,16 @@ a:has(>img.ij-nav-tiger){display:inline-flex!important;align-items:center;gap:8p
 @media(min-width:1025px){.ij-nav-brand{font-size:22px}}
 @media(max-width:374px){.ij-nav-brand{font-size:12px}a:has(>img.ij-nav-tiger){gap:5px}img.ij-nav-tiger{width:42px!important;height:37.3px!important}}
 @media(max-width:374px){.elementor-element-919950b,.elementor-element-6e5c24d{min-height:57.8px!important}}
+/* ?v=19 Sardar: 320 par IT JUNGLE ka aakhri E Book a Call button ke peeche
+   chhup raha tha, faasla sirf 5.5px tha. 340 se neeche tiger aur text
+   thora aur chhota kar diya hai taake E aur button ke darmiyan saaf
+   faasla rahe. IT safed aur JUNGLE laal waisa hi hai, 360 aur oopar
+   koi farq nahi. */
+@media(max-width:340px){
+  .ij-nav-brand{font-size:11px;letter-spacing:0}
+  a:has(>img.ij-nav-tiger){gap:4px}
+  img.ij-nav-tiger{width:36px!important;height:31.9px!important}
+}
 /* ?v=17 Sardar: Clients cards mobile par sab ek size, text andar fit.
    Naam do line honay se kuch cards oonchay thay aur lambe naam
    (musclemonsters, ProfSteveKeen) card se bahar ja rahe thay. */
