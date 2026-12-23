@@ -209,6 +209,8 @@ body.page-id-1736 header .elementor-element-919950b{min-height:75px}
 /* ?v=17 Sardar: nav mein tiger ke saath laal IT JUNGLE text */
 a:has(>img.ij-nav-tiger){display:inline-flex!important;align-items:center;gap:8px;text-decoration:none!important}
 .ij-nav-brand{font-family:Montserrat,Arial,sans-serif;font-weight:800;font-size:18px;letter-spacing:.5px;color:#FF2A1F;white-space:nowrap;line-height:1}
+/* ?v=18 Sardar: nav text mein IT safed, JUNGLE laal */
+.ij-nav-brand-it{color:#FFFFFF}
 @media(min-width:1025px){.ij-nav-brand{font-size:22px}}
 @media(max-width:374px){.ij-nav-brand{font-size:12px}a:has(>img.ij-nav-tiger){gap:5px}img.ij-nav-tiger{width:42px!important;height:37.3px!important}}
 @media(max-width:374px){.elementor-element-919950b,.elementor-element-6e5c24d{min-height:57.8px!important}}
